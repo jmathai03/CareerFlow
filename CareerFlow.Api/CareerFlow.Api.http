@@ -1,0 +1,6 @@
+@CareerFlow.Api_HostAddress = http://localhost:5187
+
+GET {{CareerFlow.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
