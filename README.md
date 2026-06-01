@@ -42,9 +42,9 @@ The frontend communicates with the ASP.NET Core backend through RESTful API endp
 - CI/CD pipeline integration
 - Advanced analytics and reporting
 
-## Screenshots
+## Dashboard
 
-(Add screenshots here later)
+![CareerFlow Dashboard](images/dashboard.png)
 
 ## Repository
 
